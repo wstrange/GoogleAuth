@@ -79,7 +79,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <commons-codec.version>1.17.1</commons-codec.version>
         <enforcer.plugin.version>3.0.0-M3</enforcer.plugin.version>
-        <httpclient5.version>5.6.3</httpclient5.version>
+        <httpclient5.version>5.6.4</httpclient5.version>
         <javadoc.plugin.version>3.2.0</javadoc.plugin.version>
         <junit.version>4.13.2</junit.version>
         <source.plugin.version>3.2.1</source.plugin.version>
